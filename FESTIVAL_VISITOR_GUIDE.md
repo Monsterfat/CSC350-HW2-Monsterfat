@@ -2,16 +2,16 @@
 
 ## Student Information
 
-- Name: [Your name]
-- Course and section: [Course and section]
-- Date: [Date]
+- Name: Jianhua Liu
+- Course and section: CSC350 Software Development F26
+- Date: 9/14/2026
 
 ## Repository Evidence
 
-- Current branch: [Branch name]
-- Personal Homework 2 GitHub URL: [Repository URL]
-- Starting `git status`: [Describe the result]
-- Starting preparation commit ID: [Short ID]
+- Current branch: main
+- Personal Homework 2 GitHub URL: https://github.com/Monsterfat/CSC350-HW2-Monsterfat.git
+- Starting `git status`: nothing to commit, working tree clean
+- Starting preparation commit ID: bd125dd
 
 ## Festival Identity
 
