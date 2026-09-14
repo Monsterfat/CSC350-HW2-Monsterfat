@@ -46,36 +46,37 @@ Keep watch for suspicious clown activity at urban areas, Our clowns only perform
 
 ## GitHub Verification
 
-[Replace this line on GitHub—not in VS Code]
+Verified on GitHub by Jianhua Liu
 
 ## Commit Evidence
 
 | Checkpoint | Short commit ID | Required message |
 |---|---|---|
 | Personalized guide | 5fdbffc | `docs: personalize festival visitor guide` |
-| Visitor access information |  | `docs: add visitor access information` |
-| GitHub verification | [ID] | `docs: verify independent homework on GitHub` |
+| Visitor access information | e68bdc8 | `docs: add visitor access information` |
+| GitHub verification | 8367038 | `docs: verify independent homework on GitHub` |
 | Final reflection | [ID] | `docs: complete independent Git reflection` |
 
 ## Individual Reflection
 
 1. What is the difference between saving a file and committing it?
 
-   [Your answer]
+   Saving it in a file means saving it locally and without pushing it to the staging area without comment, while committing it allows you to go to the staging area, and comment on changes
 
 2. What is the difference between `git diff` and `git diff --staged`?
 
-   [Your answer]
+   git diff is used to tell if something was changed,
+   git diff --staged tells you exactly what was added and removed from the repository 
 
 3. Why did the GitHub verification sentence not appear locally before `git pull`?
 
-   [Your answer]
+   Because there was no reason for your computer to pull automatically from GitHub, thus not showing locally
 
 4. What did `-u` accomplish in `git push -u origin main`?
 
-   [Your answer]
+   -u remembers the location of where the file is being pushed to
 
 5. What evidence proves that the local and GitHub repositories are synchronized at the end?
 
-   [Your answer]
+   When both commits and changes made are one in the same 
 
