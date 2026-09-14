@@ -15,34 +15,34 @@
 
 ## Festival Identity
 
-- Festival name: [Original festival name]
-- Location: [City, venue, or campus location]
-- Intended audience: [Audience]
-- Theme: [One-sentence theme]
+- Festival name: Hungry Hungry Circus
+- Location: New Hampshire, 11552
+- Intended audience: Children 13 and under
+- Theme: Circus craves naughty children
 
 ## Prediction Before the First Commit
 
 1. Where does the saved change currently live?
 
-   [Your answer]
+   Locally in my files
 
 2. Has it been staged or committed?
 
-   [Your answer]
+   Its in the staging area
 
 ## Arrival Information
 
-- Transit or parking: [One specific instruction]
-- Entrance or meeting location: [One specific location]
+- Transit or parking: Arrival at 4:00pm est
+- Entrance or meeting location: Front Entrance with giant clown mouth as a doorway
 
 ## Accessibility Information
 
-1. [Specific accessibility provision 1]
-2. [Specific accessibility provision 2]
+1. Wheelchair Ramps will be placed at key locations.
+2. Restrooms should all be within a 2 minute walking distance from the nearest restroom.
 
 ## Visitor Reminder
 
-[One concise safety or visitor reminder]
+Keep watch for suspicious clown activity at urban areas, Our clowns only perform in highly visible areas 
 
 ## GitHub Verification
 
@@ -52,8 +52,8 @@
 
 | Checkpoint | Short commit ID | Required message |
 |---|---|---|
-| Personalized guide | [ID] | `docs: personalize festival visitor guide` |
-| Visitor access information | [ID] | `docs: add visitor access information` |
+| Personalized guide | 5fdbffc | `docs: personalize festival visitor guide` |
+| Visitor access information |  | `docs: add visitor access information` |
 | GitHub verification | [ID] | `docs: verify independent homework on GitHub` |
 | Final reflection | [ID] | `docs: complete independent Git reflection` |
 
